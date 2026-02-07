@@ -1,3 +1,7 @@
 {
-    "recommendations": ["eamodio.gitlens", "pflannery.vscode-versionlens", "esbenp.prettier-vscode"]
+  "recommendations": [
+    "eamodio.gitlens",
+    "legalfina.npm-version-lens",
+    "esbenp.prettier-vscode"
+  ]
 }
